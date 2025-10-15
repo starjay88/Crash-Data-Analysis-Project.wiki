@@ -40,7 +40,7 @@ source: Data.gov
 
 URL: https://catalog.data.gov/dataset/crash-reporting-drivers-data/resource/9851a37f-4f32-464e-8ba6-c23023653a7f
 
-size:203943 records and 39 features.
+size: 203943 records and 39 features.
 
 Features: This dataset includes car accident information such as crash time/date, weather, location, vehicle model, and surface Condition.
 
@@ -59,6 +59,14 @@ Features: This dataset includes car accident information such as age, fatality, 
 Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on age group.
 
 **Project Details**
+ 
+1. Import the dataset into my data project in CSV format.
+
+2. Data preprocessing is performed by combining duplicate values ​​in the imported dataset, removing missing values, and unifying units.
+
+3. Use bar plots and count plots to identify and visualize accident frequency and injury severity by time of day, weather, and age group.
+
+4. Summarize the conclusions through EDA and visualization and derive new insights into the impact of each factor on traffic accidents.
 
 
 **References**
