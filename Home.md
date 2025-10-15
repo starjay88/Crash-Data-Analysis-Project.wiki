@@ -1,8 +1,10 @@
 **<Project Proposal>**
 
+
 **Project Name**
 
 Crash Data Analysis project
+
 
 **Team Info**
 
@@ -12,15 +14,19 @@ Members: Wonjae Hwang, Tony Baez-Ortiz
 
 Contact: whwang@angelo.edu, jbaezortiz@angelo.edu
 
+
 **Project Repo**
 
 URL: https://github.com/starjay88/Crash-Data-Analysis-Project
+
 
 **Project Description**
 
 Traffic accidents continue to occur in our lives. Reducing them is a public goal. This project will analyze how different time of day, weather, and age groups affect the frequency of accidents and the severity of injuries. Understanding the relationships derived from these findings will help develop traffic safety policies and reduce traffic accidents.
 
+
 **Dataset**
+
 
 Dataset1 Name: Crash Data Report
 
@@ -34,6 +40,7 @@ Features: This dataset includes car accident information such as crash time/date
 
 Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on timezone.
 
+
 Dataset2 Name: Crash Reporting - Drivers Data
 
 source: Data.gov
@@ -46,17 +53,19 @@ Features: This dataset includes car accident information such as crash time/date
 
 Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on weather.
 
+
 Dataset3 Name: Crash Detail Table
 
 source: Data.gov
 
-https://catalog.data.gov/dataset/crash-details-table/resource/72b47cd1-1caf-4432-8515-33e30a6b7431
+URL: https://catalog.data.gov/dataset/crash-details-table/resource/72b47cd1-1caf-4432-8515-33e30a6b7431
 
 size: 865962 records and 15 features.
 
 Features: This dataset includes car accident information such as age, fatality, and speeding.
 
 Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on age group.
+
 
 **Project Details**
  
