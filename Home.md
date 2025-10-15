@@ -30,11 +30,11 @@ Traffic accidents continue to occur in our lives. Reducing them is a public goal
 
 Dataset1 Name: Crash Data Report
 
-source: Data.gov
+Source: Data.gov
  
 URL: https://catalog.data.gov/dataset/1-08-crash-data-report-detail-498c3/resource/cff902f0-664c-4433-82b8-50adbcdbbf1e
 
-size: 51305 records and 35 features.
+Size: 51305 records and 35 features.
 
 Features: This dataset includes car accident information such as crash time/date, weather, and surface conditions.
 
@@ -43,11 +43,11 @@ Purpose: The purpose of using this dataset is to identify Crash frequency and in
 
 Dataset2 Name: Crash Reporting - Drivers Data
 
-source: Data.gov
+Source: Data.gov
 
 URL: https://catalog.data.gov/dataset/crash-reporting-drivers-data/resource/9851a37f-4f32-464e-8ba6-c23023653a7f
 
-size: 203943 records and 39 features.
+Size: 203943 records and 39 features.
 
 Features: This dataset includes car accident information such as crash time/date, weather, location, vehicle model, and surface Condition.
 
@@ -56,11 +56,11 @@ Purpose: The purpose of using this dataset is to identify Crash frequency and in
 
 Dataset3 Name: Crash Detail Table
 
-source: Data.gov
+Source: Data.gov
 
 URL: https://catalog.data.gov/dataset/crash-details-table/resource/72b47cd1-1caf-4432-8515-33e30a6b7431
 
-size: 865962 records and 15 features.
+Size: 865962 records and 15 features.
 
 Features: This dataset includes car accident information such as age, fatality, and speeding.
 
