@@ -14,7 +14,7 @@ Contact: whwang@angelo.edu, jbaezortiz@angelo.edu
 
 **Project Repo**
 
-https://github.com/starjay88/Crash-Data-Analysis-Project
+URL: https://github.com/starjay88/Crash-Data-Analysis-Project
 
 **Project Description**
 
@@ -26,21 +26,21 @@ Dataset1 Name: Crash Data Report
 
 source: Data.gov
  
-https://catalog.data.gov/dataset/1-08-crash-data-report-detail-498c3/resource/cff902f0-664c-4433-82b8-50adbcdbbf1e
+URL: https://catalog.data.gov/dataset/1-08-crash-data-report-detail-498c3/resource/cff902f0-664c-4433-82b8-50adbcdbbf1e
 
 Features: This dataset includes car accident information such as crash time/date, weather, and surface conditions.
 
-Purpose:
+Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on timezone.
 
 Dataset2 Name: Crash Reporting - Drivers Data
 
 source: Data.gov
 
-https://catalog.data.gov/dataset/crash-reporting-drivers-data/resource/9851a37f-4f32-464e-8ba6-c23023653a7f
+URL: https://catalog.data.gov/dataset/crash-reporting-drivers-data/resource/9851a37f-4f32-464e-8ba6-c23023653a7f
 
 Features: This dataset includes car accident information such as crash time/date, weather, location, vehicle model, and surface Condition.
 
-Purpose:
+Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on weather.
 
 Dataset3 Name: Crash Detail Table
 
@@ -50,7 +50,7 @@ https://catalog.data.gov/dataset/crash-details-table/resource/72b47cd1-1caf-4432
 
 Features: This dataset includes car accident information such as age, fatality, and speeding.
 
-Purpose:
+Purpose: The purpose of using this dataset is to identify Crash frequency and injury severity based on age group.
 
 **Project Details**
 
