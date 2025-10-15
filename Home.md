@@ -71,10 +71,8 @@ Purpose: The purpose of using this dataset is to identify Crash frequency and in
 
 **References**
 
-Real world data science project: traffic accident analysis
+1. Santanam, H. (2019, February 6). Real world data science project: Traffic accident analysis. freeCodeCamp. https://medium.com/free-code-camp/real-world-data-science-project-traffic-accident-analysis-e5a36775ee11
 
-URL: https://medium.com/free-code-camp/real-world-data-science-project-traffic-accident-analysis-e5a36775ee11
+2. Save, S. (2018, February 1). Accident data analysis. Kaggle. https://www.kaggle.com/code/sohamsave/accident-data-analysis
 
-Kaggle, Accident Data Analysis
-
-URL: https://www.kaggle.com/code/sohamsave/accident-data-analysis
+3. Guha Roy, I. (2021, August 26). US accidents exploratory data analysis with Python. Medium. https://medium.com/@ishitaguharoy/us-accidents-exploratory-data-analysis-with-python-27d7e1ab837f
