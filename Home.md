@@ -24,25 +24,31 @@ Traffic accidents continue to occur in our lives. Reducing them is a public goal
 
 Dataset1 Name: Crash Data Report
 
-source: https://catalog.data.gov/dataset/1-08-crash-data-report-detail-498c3/resource/cff902f0-664c-4433-82b8-50adbcdbbf1e
+source: Data.gov
+ 
+https://catalog.data.gov/dataset/1-08-crash-data-report-detail-498c3/resource/cff902f0-664c-4433-82b8-50adbcdbbf1e
 
-Features:
+Features: This dataset includes car accident information such as crash time/date, weather, and surface conditions.
 
 Purpose:
 
 Dataset2 Name: Crash Reporting - Drivers Data
 
-source: https://catalog.data.gov/dataset/crash-reporting-drivers-data/resource/9851a37f-4f32-464e-8ba6-c23023653a7f
+source: Data.gov
 
-Features:
+https://catalog.data.gov/dataset/crash-reporting-drivers-data/resource/9851a37f-4f32-464e-8ba6-c23023653a7f
+
+Features: This dataset includes car accident information such as crash time/date, weather, location, vehicle model, and surface Condition.
 
 Purpose:
 
 Dataset3 Name: Crash Detail Table
 
-source: https://catalog.data.gov/dataset/crash-details-table/resource/72b47cd1-1caf-4432-8515-33e30a6b7431
+source: Data.gov
 
-Features:
+https://catalog.data.gov/dataset/crash-details-table/resource/72b47cd1-1caf-4432-8515-33e30a6b7431
+
+Features: This dataset includes car accident information such as age, fatality, and speeding.
 
 Purpose:
 
