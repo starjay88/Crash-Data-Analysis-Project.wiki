@@ -18,7 +18,7 @@ URL: https://github.com/starjay88/Crash-Data-Analysis-Project
 
 **Project Description**
 
-Traffic accidents continue to occur in our lives. Reducing them is a public goal. This project analyzes traffic accidents that occurred in the Montgomery, Maryland area. This project analyzes how time of day, weather, and drug use affect accident frequency and injury severity, and identifies the locations of accidents. Understanding the relationships derived from these findings will help develop traffic safety policies and reduce traffic accidents.
+Traffic accidents continue to occur in our lives. Reducing them is a public goal. This project analyzes traffic accidents that occurred in the Montgomery, Maryland area. This project analyzes how time of day, weather, and other features affect accident frequency and injury severity, and identifies the locations of accidents. Understanding the relationships derived from these findings will help develop traffic safety policies and reduce traffic accidents.
 
 **Dataset**
 
@@ -32,7 +32,7 @@ Size: 116093 records and 37 features
 
 Features: This dataset includes car accident information such as crash time/date, weather, location, driver substance Abuse, latitude, longitude, location.
 
-Purpose: The purpose of this dataset is to identify crash frequency and injury severity, as well as the locations of accidents, based on weather, time of day, and drug use.
+Purpose: The purpose of this dataset is to identify crash frequency and injury severity, as well as the locations of accidents, based on weather, time of day, and location.
 
 **Dataset2 Name: Crash Reporting - Drivers Data**
 
@@ -44,7 +44,7 @@ Size: 204688 records and 39 features.
 
 Features: This dataset includes car accident information such as crash time/date, weather, location, vehicle model, and surface Condition, driver substance Abuse, latitude, longitude, location.
 
-Purpose: The purpose of this dataset is to identify crash frequency and injury severity, as well as the locations of accidents, based on weather, time of day, and drug use.
+Purpose: The purpose of this dataset is to identify crash frequency and injury severity, as well as the locations of accidents, based on weather, and time of day.
 
 **Dataset3 Name: Crash Reporting – Non-Motorists Data**
 
@@ -56,14 +56,14 @@ Size: 6883 records and 29 features.
 
 Features: This dataset includes car accident information such as crash time/date, weather, location, driver substance Abuse, latitude, longitude, location.
 
-Purpose: The purpose of this dataset is to identify crash frequency and injury severity, as well as the locations of accidents, based on weather, time of day, and drug use.
+Purpose: The purpose of this dataset is to identify crash frequency and injury severity, as well as the locations of accidents, based on weather, and time of day.
 
 **Project Details**
 1.	Import the dataset into my data project in CSV format.
 
 2.	Data preprocessing is performed by combining duplicate values in the imported dataset, removing missing values, and unifying units.
 
-3.	Use bar graphs and count graphs to visualize and identify accident frequency and injury severity by time zone, weather, and drug use, and to show accident locations.
+3.	Use bar graphs and count graphs to visualize and identify accident frequency and injury severity by time zone and weather and to show accident locations.
 
 4.	 Summarize the conclusions through EDA and visualization and derive new insights into the impact of each factor on traffic accidents.
 
